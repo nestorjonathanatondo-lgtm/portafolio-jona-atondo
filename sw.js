@@ -1,10 +1,10 @@
 /* Portafolio Jona Atondo — service worker (cache del shell, como dgapp) */
-const CACHE = "portafolio-v1";
+const CACHE = "portafolio-v2-jm";
 const SHELL = [
   "/",
   "/index.html",
   "/manifest.json",
-  "/icons/icon.svg"
+  "/icons/icon-192.png"
 ];
 
 self.addEventListener("install", (event) => {
